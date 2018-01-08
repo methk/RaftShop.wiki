@@ -32,7 +32,7 @@ While _dynamic binding_ could have been used also to implement the Raft algorith
 
 Notable feature of our implementation of RaftShop is that, since we separated the logic of replication (Raft) and the logic of the shopping (_DataManager_), other developers can easily reuse our project to implement Raft-based replication systems just by changing the logic (and the interface of interaction) of the DataManager, leaving the sub-services implementing Raft untouched.
 
-![A graphic representation of RaftShop's architecture](photo5787343375253482386.jpg)
+![A graphic representation of RaftShop's architecture](https://github.com/methk/RaftShop/blob/master/GraphicRepresentationOfRaftShop.jpg)
 
 ## Behavioural Aspects
 
